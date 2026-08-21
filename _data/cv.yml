@@ -4,7 +4,7 @@ cv:
   email: zhenghuawei [at] zju.edu.cn
   location: Hangzhou, China
   image: assets/img/prof_pic.jpg
-  summary: I work on data agents and trustworthy large language models, with a focus on LLM safety, retrieval reasoning, intelligent question answering systems, Text-to-SQL, and Schema Linking.
+  summary: My research focuses on data agents and trustworthy large language models, with research and engineering experience in LLM safety, data-agent systems, and retrieval and reasoning over complex data.
 
   social_networks:
     - network: GitHub

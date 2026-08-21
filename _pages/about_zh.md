@@ -34,7 +34,7 @@ latest_posts:
 
 我是郑华伟，目前为浙江大学软件工程硕士研究生，导师为[邓达臻老师](https://dengdazhen.github.io/)，预计 2027 年毕业。
 
-我的研究方向围绕**数据智能体**与**可信大语言模型**，重点关注 LLM 安全、检索推理、智能问答系统、Text-to-SQL 与 Schema Linking 等方向中的可靠系统构建。
+我的主要研究方向是**数据智能体（Data Agents）与可信大语言模型**，在大模型安全、数据智能体系统，以及面向复杂数据的检索与推理等方面积累了研究与工程实践经验。
 
 <p class="about-hobby">研究之外，我喜欢电影、剧集、阅读、音乐、历史、科技和游戏，尤其是能带来启发或沉浸体验的作品。<span class="about-side-quote about-side-quote-zh"><span class="about-side-quote-text">成功只有一个——按照自己的方式，去度过人生。</span><span class="about-side-quote-source">——《明朝那些事儿》</span></span></p>
 

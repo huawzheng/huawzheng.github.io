@@ -37,7 +37,7 @@ latest_posts:
 
 I am Huawei Zheng, a master student in Software Engineering at Zhejiang University, advised by [Prof. Dazhen Deng](https://dengdazhen.github.io/), expected to graduate in 2027.
 
-My research centers on **data agents** and **trustworthy large language models**, with a particular interest in building reliable systems for LLM safety, retrieval reasoning, intelligent question answering, Text-to-SQL, and Schema Linking.
+My research focuses on **data agents** and **trustworthy large language models**, with research and engineering experience in LLM safety, data-agent systems, and retrieval and reasoning over complex data.
 
 <p class="about-hobby">Beyond research, I enjoy films, series, books, music, history, technology, and games that offer fresh perspectives or immersive experiences. <span class="about-side-quote about-side-quote-en"><span class="about-side-quote-text">Seize the day.</span><span class="about-side-quote-source">— <em>Dead Poets Society</em></span></span></p>
 
