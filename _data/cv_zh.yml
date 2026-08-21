@@ -4,7 +4,7 @@ cv:
   email: zhenghuawei [at] zju.edu.cn
   location: 杭州，中国
   image: assets/img/prof_pic.jpg
-  summary: 我的研究方向包括数据智能体与可信大语言模型，重点关注 LLM 安全、检索推理、智能问答系统、Text-to-SQL 与 Schema Linking。
+  summary: 我的主要研究方向是数据智能体（Data Agents）与可信大语言模型，在大模型安全、数据智能体系统，以及面向复杂数据的检索与推理等方面积累了研究与工程实践经验。
 
   social_networks:
     - network: GitHub
